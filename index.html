@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dial-a-Bride</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    #splash-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    #splash-screen img {
+      max-width: 80%;
+      max-height: 80%;
+    }
+
+    #main-content {
+      display: none;
+      padding-top: 80px;
+    }
+
+    .navbar-custom {
+      background-color: rgba(0, 0, 0, 0.7);
+    }
+
+    .navbar-custom .nav-link {
+      color: white !important;
+    }
+
+    .navbar-toggler {
+      border-color: rgba(255,255,255,0.5);
+    }
+
+    .profile-card {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .profile-image {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .btn-xl {
+      font-size: 1.5rem;
+      padding: 0.75rem 2rem;
+    }
+
+    .neon-blue {
+      background-color: #007BFF;
+      border: none;
+      color: white;
+      text-shadow:
+        0 0 5px #00aaff,
+        0 0 10px #00aaff,
+        0 0 20px #00aaff;
+      box-shadow:
+        0 0 10px #00aaff,
+        0 0 20px #00aaff,
+        0 0 30px #00aaff;
+    }
+
+    .neon-blue:hover {
+      background-color: #0056b3;
+      box-shadow: 0 0 15px #00aaff, 0 0 25px #00aaff;
+    }
+
+    .neon-green {
+      background-color: #28a745;
+      border: none;
+      color: white;
+      text-shadow:
+        0 0 5px #00ff00,
+        0 0 10px #00ff00,
+        0 0 20px #00ff00;
+      box-shadow:
+        0 0 10px #00ff00,
+        0 0 20px #00ff00,
+        0 0 30px #00ff00;
+    }
+
+    .neon-green:hover {
+      background-color: #218838;
+      box-shadow: 0 0 15px #00ff00, 0 0 25px #00ff00;
+    }
+
+    .modal-box {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0, 0, 0, 0.85);
+      color: white;
+      padding: 25px 20px;
+      border-radius: 10px;
+      width: calc(100% - 20px);
+      max-width: 1000px;
+      max-height: 70vh;
+      overflow-y: auto;
+      z-index: 20;
+      text-align: left;
+      box-sizing: border-box;
+    }
+
+    @media (max-width: 576px) {
+      .profile-card {
+        margin-top: 5px !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Splash Screen -->
+  <div id="splash-screen">
+    <img src="logo.png" alt="Dial-a-Bride Logo">
+  </div>
+
+  <!-- Main Content -->
+  <div id="main-content">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+      <a class="navbar-brand" href="#">Dial-a-Bride</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#" id="showPricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" id="showReturns">Returns Policy</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://www.tiktok.com/@ash.vortex" target="_blank">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://find-and-update.company-information.service.gov.uk/officers/5iP6_CHS5_JpM7AHBqXwBr8UXbQ/appointments" target="_blank">Legal Details</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Profile Card -->
+    <div class="container mt-0">
+      <div class="card profile-card shadow-lg">
+        <img class="profile-image" src="dana.jpg" alt="Profile Photo">
+        <div class="card-body">
+          <h3 class="card-title">Name: Dana Nazeronko</h3>
+          <p class="card-text"><strong>Age:</strong> 25</p>
+          <p class="card-text"><strong>Gender:</strong> Female</p>
+          <p class="card-text"><strong>Location:</strong> Leeds, UK</p>
+          <p class="card-text"><strong>Bio:</strong> Dana is a charismatic and adventurous woman who loves to travel at your expense, make you pay for her family, and connect with people who can fund her lavish lifestyle.</p>
+          <p class="card-text">Dana is seeking a long-term partner who's ready to pay for everything and give her a better life than she had in Mother Russia.</p>
+          <div class="d-flex justify-content-between mt-4">
+            <a href="https://www.tiktok.com/@_dana21_" target="_blank" class="btn neon-blue mr-2 w-50">Profile</a>
+            <a href="https://www.tiktok.com/@ash.vortex" target="_blank" class="btn neon-green w-50">Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pricing Modal -->
+    <div class="modal-box" id="pricingBox">
+      <h4>Our Pricing</h4>
+      <p>
+        💍 Standard Package – £999<br>
+        👑 Premium Package – £1999<br>
+        ✈️ International Match – £2999
+      </p>
+      <p class="mt-3 small"><em>(VISA fees may apply, contact your local embassy)</em></p>
+      <button class="btn btn-sm btn-light mt-3" id="hidePricing">Close</button>
+    </div>
+
+    <!-- Returns Modal -->
+    <div class="modal-box" id="returnsBox">
+      <h4>Returns Policy</h4>
+      <p>
+        Due to the nature of our services, once a Dial-a-Bride package has been confirmed and processed, refunds are not available unless legally mandated.<br><br>
+        Clients must ensure they have fully read the compatibility guide and engaged in our recommended pre-selection interviews.<br><br>
+        If an incompatibility or serious issue arises, our team may, at its discretion, offer a partial credit toward a future match.<br><br>
+        Return eligibility depends on multiple factors including international travel restrictions, visa approvals, and client conduct.<br><br>
+        To request consideration for a return, please contact us within 14 days of the arranged meeting.
+      </p>
+      <button class="btn btn-sm btn-light mt-3" id="hideReturns">Close</button>
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      setTimeout(function () {
+        $('#splash-screen').fadeOut(1000, function () {
+          $('#main-content').fadeIn();
+        });
+      }, 2000);
+
+      $('#showPricing').click(function (e) {
+        e.preventDefault();
+        $('.navbar-collapse').collapse('hide');
+        $('#pricingBox').fadeIn();
+      });
+
+      $('#hidePricing').click(function () {
+        $('#pricingBox').fadeOut();
+      });
+
+      $('#showReturns').click(function (e) {
+        e.preventDefault();
+        $('.navbar-collapse').collapse('hide');
+        $('#returnsBox').fadeIn();
+      });
+
+      $('#hideReturns').click(function () {
+        $('#returnsBox').fadeOut();
+      });
+    });
+  </script>
+</body>
+</html>
